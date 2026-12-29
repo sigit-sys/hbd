@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#dcecff">
+<meta name="description" content="A little birthday surprise, made with love for Sayang.">
+<title>Happy Birthday Sayang 💙</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="particles" aria-hidden="true"></div>
+<div id="petals" aria-hidden="true"></div>
+<div id="garden" aria-hidden="true"></div>
+<div class="butterfly butterfly-one" aria-hidden="true">🦋</div>
+<div class="butterfly butterfly-two" aria-hidden="true">🦋</div>
+<div class="butterfly butterfly-three" aria-hidden="true">🦋</div>
+
+<section class="welcome" id="welcome">
+<div class="welcome-card">
+<div class="welcome-flower">❀</div>
+<p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+<h1>Happy <span>Birthday</span></h1>
+<div class="welcome-divider"><span>✧</span><span>♡</span><span>✧</span></div>
+<p class="welcome-name">For Sayang</p>
+<p class="welcome-message">Di antara jutaan bunga yang bermekaran, ada satu hari yang begitu istimewa.<br><br>Hari ketika seseorang yang indah dilahirkan ke dunia.</p>
+<button class="primary-button" id="openButton"><span>♡</span> Buka</button>
+<button type="button" id="openingMusicButton" aria-pressed="false" style="display:block;margin:15px auto;padding:10px 20px;border:1px solid #8fc7ff;border-radius:30px;background:transparent;color:#b9dcff;cursor:pointer">♫ Putar Musik</button>
+<p class="made-with-love">MADE WITH LOVE · JUST FOR YOU</p>
+</div>
+<div class="welcome-bottom">✿ Design By &copy; <span id="year"></span> Sigit Pratama &nbsp; ✿</div>
+</section>
+
+<main id="mainContent" tabindex="-1" hidden>
+<section class="hero section-container">
+<div class="hero-decoration">❀</div>
+<p class="eyebrow">TODAY IS YOUR SPECIAL DAY</p>
+<div class="cake-container">
+<div class="cake-candles" id="cakeCandles">
+<span class="candle"><span class="flame"></span><span class="smoke">〰</span></span>
+<span class="candle"><span class="flame"></span><span class="smoke">〰</span></span>
+<span class="candle"><span class="flame"></span><span class="smoke">〰</span></span>
+</div>
+<button id="cakeButton" class="cake-button" aria-label="Tiup lilin ulang tahun"><span id="cakeEmoji">🎂</span><small id="cakeHint">Klik untuk meniup lilin 💙</small></button>
+</div>
+<h2 class="wish-text" id="wishText" role="status" hidden>Make a Wish, Sayang ! ✨</h2>
+<h1 class="hero-title">Happy Birthday!</h1>
+<p class="hero-name">Sayang <span>♡</span></p>
+<div class="floral-divider">✧ ─── ❀ ─── ✧</div>
+<p class="typing-text" id="typingText" aria-live="off"></p>
+<a href="#gallery" class="scroll-indicator">Scroll to discover your surprise <span>↓</span></a>
+</section>
+<section class="gallery section-container" id="gallery">
+<div class="section-heading reveal"><p class="eyebrow">EVERY PICTURE TELLS A STORY</p><h2>Our Beautiful Memories</h2><p>Setiap foto menyimpan cerita, setiap cerita menyimpan kenangan.</p></div>
+<div class="photo-grid">
+<figure class="photo-card reveal"><img src="assets/images/bunga.jpeg" alt="Kenangan pertama" loading="lazy"><figcaption>I'M ♡</figcaption></figure>
+<figure class="photo-card reveal"><img src="assets/images/pink.jpeg" alt="Kenangan kedua" loading="lazy"><figcaption>Your Beautiful Smile</figcaption></figure>
+<figure class="photo-card reveal"><img src="assets/images/mah.jpeg" alt="Kenangan ketiga" loading="lazy"><figcaption>Little Happiness</figcaption></figure>
+<figure class="photo-card reveal"><img src="assets/images/keluarga.jpeg" alt="Kenangan keempat" loading="lazy"><figcaption>Special Memories</figcaption></figure>
+<figure class="photo-card reveal"><img src="assets/images/kuning.jpeg" alt="Kenangan kelima" loading="lazy"><figcaption>Lovely Day</figcaption></figure>
+<figure class="photo-card reveal"><img src="assets/images/hitam.jpeg" alt="Kenangan keenam" loading="lazy"><figcaption>Forever Remembered</figcaption></figure>
+</div><p class="gallery-footer reveal">Little moments, endless memories. 💙</p>
+</section>
+<section class="letter-section section-container">
+<div class="section-heading reveal"><p class="eyebrow">WORDS FROM THE HEART</p><h2>A Letter For You</h2><p>Ada beberapa kata yang ingin kusampaikan di hari spesialmu.</p></div>
+<button class="envelope-button" id="letterButton" aria-expanded="false" aria-controls="letterContent"><span class="envelope-icon">💌</span><span id="letterButtonText">Buka Surat</span><small>A little message for you</small></button>
+<article class="letter-paper" id="letterContent" hidden>
+<div class="letter-decoration">❀</div><h3>Dear Sayang,</h3>
+<p>Selamat ulang tahun untuk seseorang yang begitu istimewa.</p>
+<p>Hari ini adalah hari yang spesial. Semoga bertambahnya usiamu membawa lebih banyak kebahagiaan, kesehatan, ketenangan, dan hal-hal baik dalam hidupmu.</p>
+<p>Semoga setiap langkah yang kamu ambil selalu dimudahkan. Semoga impian-impian yang selama ini kamu simpan perlahan menemukan jalannya untuk menjadi kenyataan.</p>
+<p>Jangan pernah merasa bahwa dirimu tidak cukup baik. Kamu berharga, kamu istimewa, dan kamu pantas mendapatkan banyak kebahagiaan.</p>
+<p>Tetaplah tersenyum, tetaplah tumbuh, dan tetaplah menjadi dirimu sendiri. Seperti bunga yang selalu menemukan caranya untuk bermekaran.</p>
+<p>Semoga dunia selalu memperlakukanmu dengan lembut.</p>
+<p class="letter-signature">With Love, 💙<br>Sigit</p><div class="letter-bottom">♡ ❀ ♡</div>
+</article></section>
+<section class="ending-section section-container">
+<div class="ending-flower reveal">❀</div><p class="eyebrow">ONE MORE THING...</p>
+<h2 class="ending-title reveal">Keep Blooming <span>Beautifully</span></h2>
+<p class="ending-message reveal">May your days be filled with love, your heart with happiness, and your life with beautiful surprises.</p>
+<div class="floral-divider">✧ ─── ♡ ─── ✧</div><p class="ending-name">Happy Birthday, Desi Sayang! 💙</p>
+<button class="primary-button" id="backButton">♡ Ulangi Kejutan</button><p class="made-with-love">MADE WITH LOVE · JUST FOR YOU</p>
+</section></main>
+
+<audio id="openingMusic" src="assets/music/hbd.mp3" loop preload="auto" autoplay></audio>
+<audio id="backgroundMusic" src="assets/music/Bersamanya.mp3" loop preload="auto"></audio>
+<button class="music-button" id="musicButton" aria-pressed="false" aria-label="Putar musik" hidden>♫</button>
+<dialog id="photoModal" class="photo-modal" aria-label="Foto kenangan"><button class="close-modal" id="closeModal" aria-label="Tutup foto">×</button><img id="modalImage" alt="Foto kenangan"><p id="modalCaption"></p></dialog>
+
+<script src="script.js"></script>
+<script>
+(() => {
+    const opening = document.getElementById('openingMusic');
+    const main = document.getElementById('backgroundMusic');
+    const open = document.getElementById('openButton');
+    const back = document.getElementById('backButton');
+    const toggle = document.getElementById('openingMusicButton');
+    let isOpening = true;
+    let wantsOpening = true;
+    opening.volume = 0.8;
+    main.volume = 0.45;
+
+    function sync() {
+        const playing = !opening.paused;
+        toggle.textContent = playing ? 'Ⅱ Jeda Musik' : '♫ Putar Musik';
+        toggle.setAttribute('aria-pressed', String(playing));
+    }
+    function playOpening() {
+        if (!isOpening || !wantsOpening) return;
+        main.pause();
+        opening.play().then(() => {
+            if (!isOpening || !wantsOpening) opening.pause();
+            sync();
+        }).catch(() => {
+            sync();
+        });
+    }
+    function stop(audio, reset = true) {
+        audio.pause();
+        if (reset) audio.currentTime = 0;
+    }
+    function playMain() {
+        stop(opening);
+        main.play().catch(() => {});
+    }
+    opening.addEventListener('play', () => {
+        if (!isOpening || !wantsOpening) opening.pause();
+        else main.pause();
+        sync();
+    });
+    opening.addEventListener('pause', sync);
+    opening.addEventListener('error', () => {
+        toggle.textContent = '⚠ Periksa file hbd.mp3';
+    });
+
+    // Capture runs before the existing script's button handlers.
+    open.addEventListener('click', () => {
+        isOpening = false;
+        wantsOpening = false;
+        stop(opening);
+        playMain();
+    }, true);
+    back.addEventListener('click', () => {
+        isOpening = true;
+        wantsOpening = true;
+        stop(main);
+        playOpening();
+    }, true);
+    toggle.addEventListener('click', () => {
+        if (!opening.paused) {
+            wantsOpening = false;
+            opening.pause();
+        } else {
+            wantsOpening = true;
+            playOpening();
+        }
+    });
+    // Retry only after real user gestures, never while explicitly paused.
+    ['pointerdown','keydown'].forEach(type => {
+        document.addEventListener(type, () => {
+            if (isOpening && wantsOpening && opening.paused) playOpening();
+        }, true);
+    });
+    playOpening();
+})();
+</script>
+</body>
+</html>
